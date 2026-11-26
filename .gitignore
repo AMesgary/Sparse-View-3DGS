@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv310/
+venv/
+
+# Dataset and training outputs
+data/
+outputs/
+*.pt
+*.pth
+*.ply
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# System files
+.DS_Store

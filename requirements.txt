@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+--find-links https://docs.gsplat.studio/whl/pt24cu124/gsplat/
+
+torch==2.4.1+cu124
+torchvision==0.19.1+cu124
+gsplat==1.5.3+pt24cu124
+numpy==2.2.6
+pillow==12.3.0
+matplotlib==3.10.9
+packaging==26.4
